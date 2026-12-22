@@ -2,7 +2,7 @@
 
 <img src="assets/header.svg" width="100%" alt="Miguel Angel - ingeniería de sistemas, UCSM, Arequipa" />
 
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=30&duration=3200&pause=1400&color=A8C8F5&center=true&vCenter=true&width=760&height=56&lines=estudiante+de+ingenier%C3%ADa+de+sistemas+%C2%B7+UCSM;construyo+webs%2C+apps+m%C3%B3viles+y+backends;produzco+m%C3%BAsica+de+madrugada;while(!succeed)+try();" alt="typing" />
+<img src="assets/typing.svg" alt="typing" />
 
 <img src="assets/divider-wave.svg" width="100%" alt="" />
 
@@ -35,9 +35,7 @@
 <img src="assets/title-stack.svg" width="100%" alt="stack" />
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css,php&theme=dark&perline=8" alt="web" /><br/><br/>
-  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio,firebase,supabase,godot&theme=dark&perline=8" alt="móvil y juegos" /><br/><br/>
-  <img src="https://skillicons.dev/icons?i=python,fastapi,java,cpp,mysql,docker,git,linux&theme=dark&perline=8" alt="backend y herramientas" />
+  <img src="assets/stack.svg" width="442" alt="TypeScript, JavaScript, React, Next.js, Tailwind, HTML, CSS, PHP, Flutter, Dart, Kotlin, Android Studio, Firebase, Supabase, Godot, Python, FastAPI, Java, C++, MySQL, Docker, Git y Linux" />
 </div>
 
 <br/>

@@ -1,15 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 314" width="440" height="314" role="img" aria-label="Taller de Máscaras: Juego 3D de exploración y alquimia: recolecta, mezcla y descubre.">
 <defs>
 <clipPath id="c"><rect width="440" height="300" rx="22"/></clipPath><clipPath id="p"><rect x="18" y="126" width="404" height="156" rx="18"/></clipPath>
-<filter id="soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="34"/></filter>
-<filter id="frost" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="9"/></filter>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b2f5c"/><stop offset="1" stop-color="#0a1020"/></linearGradient>
 <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset=".4" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity=".38"/></linearGradient>
-<g id="scene"><rect width="440" height="300" fill="url(#bg)"/>
-<circle class="o1" cx="90" cy="70" r="80" fill="#3aa583" opacity=".55" filter="url(#soft)"/><circle class="o2" cx="360" cy="210" r="95" fill="#7a5bc0" opacity=".55" filter="url(#soft)"/>
-<circle class="bb" cx="186" cy="62" r="5" fill="#7fe0b0" style="animation-delay:-0s"/><circle class="bb" cx="204" cy="62" r="3.5" fill="#f6c177" style="animation-delay:-1.1s"/><circle class="bb" cx="222" cy="62" r="6" fill="#7fe0b0" style="animation-delay:-2.2s"/><circle class="bb" cx="240" cy="62" r="4" fill="#f2a7c3" style="animation-delay:-0.6s"/><circle class="bb" cx="256" cy="62" r="5" fill="#7fe0b0" style="animation-delay:-1.7s"/><circle class="bb" cx="212" cy="62" r="3" fill="#f4e6d8" style="animation-delay:-2.8s"/><ellipse cx="220" cy="70" rx="62" ry="12" fill="#4fc48e"/><ellipse cx="220" cy="70" rx="44" ry="6" fill="#a8f0cc" opacity=".6"/>
-<path d="M158 70c-14 34 4 76 62 76s76-42 62-76c0 7-28 13-62 13s-62-6-62-13z" fill="#43609f"/><path d="M168 92c0 20 10 34 26 42" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="4" stroke-linecap="round"/>
-<ellipse cx="220" cy="70" rx="64" ry="13" fill="none" stroke="#f4e6d8" stroke-opacity=".7" stroke-width="3"/></g>
+<radialGradient id="o1g"><stop offset="0" stop-color="#3aa583" stop-opacity=".55"/><stop offset=".45" stop-color="#3aa583" stop-opacity="0.37"/><stop offset=".75" stop-color="#3aa583" stop-opacity="0.11"/><stop offset="1" stop-color="#3aa583" stop-opacity="0"/></radialGradient><radialGradient id="o2g"><stop offset="0" stop-color="#7a5bc0" stop-opacity=".55"/><stop offset=".45" stop-color="#7a5bc0" stop-opacity="0.37"/><stop offset=".75" stop-color="#7a5bc0" stop-opacity="0.11"/><stop offset="1" stop-color="#7a5bc0" stop-opacity="0"/></radialGradient><clipPath id="top"><rect width="440" height="127"/></clipPath>
 </defs>
 <style>text{font-family:'JetBrains Mono','Cascadia Code','SF Mono',Menlo,Consolas,'Courier New',monospace}
 @keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(46px,-24px)}}
@@ -19,8 +13,11 @@
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.sheen{opacity:0}}
 .bb{animation:bb 3.4s ease-in infinite}@keyframes bb{0%{transform:translateY(8px);opacity:0}25%{opacity:.95}100%{transform:translateY(-54px);opacity:0}}</style>
 <g clip-path="url(#c)">
-<use href="#scene"/>
-<g clip-path="url(#p)"><use href="#scene" filter="url(#frost)"/><rect x="18" y="126" width="404" height="156" fill="#0d1830" opacity=".6"/></g>
+<rect width="440" height="300" fill="url(#bg)"/><circle class="o1" cx="90" cy="70" r="148" fill="url(#o1g)"/><circle class="o2" cx="360" cy="210" r="175" fill="url(#o2g)"/>
+<g clip-path="url(#top)"><circle class="bb" cx="186" cy="62" r="5" fill="#7fe0b0" style="animation-delay:-0s"/><circle class="bb" cx="204" cy="62" r="3.5" fill="#f6c177" style="animation-delay:-1.1s"/><circle class="bb" cx="222" cy="62" r="6" fill="#7fe0b0" style="animation-delay:-2.2s"/><circle class="bb" cx="240" cy="62" r="4" fill="#f2a7c3" style="animation-delay:-0.6s"/><circle class="bb" cx="256" cy="62" r="5" fill="#7fe0b0" style="animation-delay:-1.7s"/><circle class="bb" cx="212" cy="62" r="3" fill="#f4e6d8" style="animation-delay:-2.8s"/><ellipse cx="220" cy="70" rx="62" ry="12" fill="#4fc48e"/><ellipse cx="220" cy="70" rx="44" ry="6" fill="#a8f0cc" opacity=".6"/>
+<path d="M158 70c-14 34 4 76 62 76s76-42 62-76c0 7-28 13-62 13s-62-6-62-13z" fill="#43609f"/><path d="M168 92c0 20 10 34 26 42" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="220" cy="70" rx="64" ry="13" fill="none" stroke="#f4e6d8" stroke-opacity=".7" stroke-width="3"/></g>
+<rect x="18" y="126" width="404" height="156" rx="18" fill="#0d1830" opacity=".6"/>
 <rect x="18.75" y="126.75" width="402.5" height="154.5" rx="17.5" fill="#fff" fill-opacity=".04" stroke="url(#edge)" stroke-width="1.5"/>
 <text x="38" y="161" fill="#f4e6d8" font-size="21" font-weight="700">Taller de Máscaras</text>
 <text x="344" y="159" fill="#9fe8c4" font-size="12">ver repo</text><g transform="translate(323.6 148) scale(0.583)" fill="none" stroke="#9fe8c4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></g>

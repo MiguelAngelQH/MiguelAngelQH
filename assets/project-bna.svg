@@ -1,18 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 314" width="440" height="314" role="img" aria-label="BNA · Tarjetas: Módulo de tarjetas de débito del banco que construimos en la UCSM.">
 <defs>
 <clipPath id="c"><rect width="440" height="300" rx="22"/></clipPath><clipPath id="p"><rect x="18" y="126" width="404" height="156" rx="18"/></clipPath>
-<filter id="soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="34"/></filter>
-<filter id="frost" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="9"/></filter>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b2f5c"/><stop offset="1" stop-color="#0a1020"/></linearGradient>
 <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset=".4" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity=".38"/></linearGradient>
-<g id="scene"><rect width="440" height="300" fill="url(#bg)"/>
-<circle class="o1" cx="90" cy="70" r="80" fill="#c8708f" opacity=".55" filter="url(#soft)"/><circle class="o2" cx="360" cy="210" r="95" fill="#3f7be0" opacity=".55" filter="url(#soft)"/>
-<linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8fb6ff" stop-opacity=".7"/><stop offset="1" stop-color="#12265a" stop-opacity=".8"/></linearGradient><g class="cd"><g transform="translate(0 14) rotate(-8 220 90)">
-<rect x="112" y="16" width="216" height="136" rx="14" fill="#2f5bb8"/><rect x="112" y="16" width="216" height="136" rx="14" fill="url(#cg)"/>
-<rect x="132" y="56" width="32" height="24" rx="5" fill="#f6c177"/><path d="M132 68h32M148 56v24" stroke="#8a6330" stroke-width="1.2"/>
-<path d="M174 60a10 10 0 0 1 0 16M180 56a16 16 0 0 1 0 24" fill="none" stroke="#f4e6d8" stroke-width="2" stroke-linecap="round"/>
-<text x="132" y="42" fill="#f4e6d8" font-size="13" font-weight="700">BNA</text><circle cx="288" cy="38" r="9" fill="#f2a7c3" opacity=".9"/><circle cx="301" cy="38" r="9" fill="#f6c177" opacity=".8"/>
-<rect x="112.7" y="16.7" width="214.6" height="134.6" rx="13.4" fill="none" stroke="#fff" stroke-opacity=".5"/></g></g></g>
+<radialGradient id="o1g"><stop offset="0" stop-color="#c8708f" stop-opacity=".55"/><stop offset=".45" stop-color="#c8708f" stop-opacity="0.37"/><stop offset=".75" stop-color="#c8708f" stop-opacity="0.11"/><stop offset="1" stop-color="#c8708f" stop-opacity="0"/></radialGradient><radialGradient id="o2g"><stop offset="0" stop-color="#3f7be0" stop-opacity=".55"/><stop offset=".45" stop-color="#3f7be0" stop-opacity="0.37"/><stop offset=".75" stop-color="#3f7be0" stop-opacity="0.11"/><stop offset="1" stop-color="#3f7be0" stop-opacity="0"/></radialGradient><clipPath id="top"><rect width="440" height="127"/></clipPath>
 </defs>
 <style>text{font-family:'JetBrains Mono','Cascadia Code','SF Mono',Menlo,Consolas,'Courier New',monospace}
 @keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(46px,-24px)}}
@@ -22,8 +13,14 @@
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.sheen{opacity:0}}
 .cd{animation:fl 7s ease-in-out infinite}@keyframes fl{0%,100%{transform:translateY(2px)}50%{transform:translateY(-6px)}}</style>
 <g clip-path="url(#c)">
-<use href="#scene"/>
-<g clip-path="url(#p)"><use href="#scene" filter="url(#frost)"/><rect x="18" y="126" width="404" height="156" fill="#0d1830" opacity=".6"/></g>
+<rect width="440" height="300" fill="url(#bg)"/><circle class="o1" cx="90" cy="70" r="148" fill="url(#o1g)"/><circle class="o2" cx="360" cy="210" r="175" fill="url(#o2g)"/>
+<g clip-path="url(#top)"><linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8fb6ff" stop-opacity=".7"/><stop offset="1" stop-color="#12265a" stop-opacity=".8"/></linearGradient><g class="cd"><g transform="translate(0 14) rotate(-8 220 90)">
+<rect x="112" y="16" width="216" height="136" rx="14" fill="#2f5bb8"/><rect x="112" y="16" width="216" height="136" rx="14" fill="url(#cg)"/>
+<rect x="132" y="56" width="32" height="24" rx="5" fill="#f6c177"/><path d="M132 68h32M148 56v24" stroke="#8a6330" stroke-width="1.2"/>
+<path d="M174 60a10 10 0 0 1 0 16M180 56a16 16 0 0 1 0 24" fill="none" stroke="#f4e6d8" stroke-width="2" stroke-linecap="round"/>
+<text x="132" y="42" fill="#f4e6d8" font-size="13" font-weight="700">BNA</text><circle cx="288" cy="38" r="9" fill="#f2a7c3" opacity=".9"/><circle cx="301" cy="38" r="9" fill="#f6c177" opacity=".8"/>
+<rect x="112.7" y="16.7" width="214.6" height="134.6" rx="13.4" fill="none" stroke="#fff" stroke-opacity=".5"/></g></g></g>
+<rect x="18" y="126" width="404" height="156" rx="18" fill="#0d1830" opacity=".6"/>
 <rect x="18.75" y="126.75" width="402.5" height="154.5" rx="17.5" fill="#fff" fill-opacity=".04" stroke="url(#edge)" stroke-width="1.5"/>
 <text x="38" y="161" fill="#f4e6d8" font-size="21" font-weight="700">BNA · Tarjetas</text>
 <text x="336" y="159" fill="#f2a7c3" font-size="12">en equipo</text><g transform="translate(316.3 148) scale(0.583)" fill="none" stroke="#f2a7c3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></g>

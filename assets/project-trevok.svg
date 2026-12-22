@@ -1,17 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 314" width="440" height="314" role="img" aria-label="Trevok: Obras, finanzas, inventario y personal para constructoras, con y sin internet.">
 <defs>
 <clipPath id="c"><rect width="440" height="300" rx="22"/></clipPath><clipPath id="p"><rect x="18" y="126" width="404" height="156" rx="18"/></clipPath>
-<filter id="soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="34"/></filter>
-<filter id="frost" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="9"/></filter>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b2f5c"/><stop offset="1" stop-color="#0a1020"/></linearGradient>
 <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset=".4" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity=".38"/></linearGradient>
-<g id="scene"><rect width="440" height="300" fill="url(#bg)"/>
-<circle class="o1" cx="90" cy="70" r="80" fill="#4f78d1" opacity=".55" filter="url(#soft)"/><circle class="o2" cx="360" cy="210" r="95" fill="#d98a3d" opacity=".55" filter="url(#soft)"/>
-<g fill="none" stroke="#f4e6d8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-<path d="M120 300V34M138 300V34M120 60l18 20M138 60l-18 20M120 80l18 20M138 80l-18 20M120 100l18 20M138 100l-18 20M120 120l18 20"/>
-<path d="M60 46H372M129 14 60 46M129 14 372 46M150 46l14-9 14 9 14-7 14 7 14-6 14 6 14-5 14 5 14-4 14 4"/>
-<rect x="60" y="46" width="30" height="16" fill="#f6c177" stroke="none"/></g>
-<g class="hook"><path d="M250 46v44" stroke="#f4e6d8" stroke-width="2"/><rect x="243" y="42" width="14" height="8" rx="2" fill="#f6c177"/><path d="M228 102l22-12 22 12" fill="none" stroke="#f4e6d8" stroke-width="2"/><rect x="224" y="102" width="52" height="10" rx="2" fill="#f2a7c3"/></g></g>
+<radialGradient id="o1g"><stop offset="0" stop-color="#4f78d1" stop-opacity=".55"/><stop offset=".45" stop-color="#4f78d1" stop-opacity="0.37"/><stop offset=".75" stop-color="#4f78d1" stop-opacity="0.11"/><stop offset="1" stop-color="#4f78d1" stop-opacity="0"/></radialGradient><radialGradient id="o2g"><stop offset="0" stop-color="#d98a3d" stop-opacity=".55"/><stop offset=".45" stop-color="#d98a3d" stop-opacity="0.37"/><stop offset=".75" stop-color="#d98a3d" stop-opacity="0.11"/><stop offset="1" stop-color="#d98a3d" stop-opacity="0"/></radialGradient><clipPath id="top"><rect width="440" height="127"/></clipPath>
 </defs>
 <style>text{font-family:'JetBrains Mono','Cascadia Code','SF Mono',Menlo,Consolas,'Courier New',monospace}
 @keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(46px,-24px)}}
@@ -21,8 +13,13 @@
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.sheen{opacity:0}}
 .hook{animation:hook 11s ease-in-out infinite}@keyframes hook{0%,12%,100%{transform:translateX(-50px)}50%,62%{transform:translateX(84px)}}</style>
 <g clip-path="url(#c)">
-<use href="#scene"/>
-<g clip-path="url(#p)"><use href="#scene" filter="url(#frost)"/><rect x="18" y="126" width="404" height="156" fill="#0d1830" opacity=".6"/></g>
+<rect width="440" height="300" fill="url(#bg)"/><circle class="o1" cx="90" cy="70" r="148" fill="url(#o1g)"/><circle class="o2" cx="360" cy="210" r="175" fill="url(#o2g)"/>
+<g clip-path="url(#top)"><g fill="none" stroke="#f4e6d8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M120 300V34M138 300V34M120 60l18 20M138 60l-18 20M120 80l18 20M138 80l-18 20M120 100l18 20M138 100l-18 20M120 120l18 20"/>
+<path d="M60 46H372M129 14 60 46M129 14 372 46M150 46l14-9 14 9 14-7 14 7 14-6 14 6 14-5 14 5 14-4 14 4"/>
+<rect x="60" y="46" width="30" height="16" fill="#f6c177" stroke="none"/></g>
+<g class="hook"><path d="M250 46v44" stroke="#f4e6d8" stroke-width="2"/><rect x="243" y="42" width="14" height="8" rx="2" fill="#f6c177"/><path d="M228 102l22-12 22 12" fill="none" stroke="#f4e6d8" stroke-width="2"/><rect x="224" y="102" width="52" height="10" rx="2" fill="#f2a7c3"/></g></g>
+<rect x="18" y="126" width="404" height="156" rx="18" fill="#0d1830" opacity=".6"/>
 <rect x="18.75" y="126.75" width="402.5" height="154.5" rx="17.5" fill="#fff" fill-opacity=".04" stroke="url(#edge)" stroke-width="1.5"/>
 <text x="38" y="161" fill="#f4e6d8" font-size="21" font-weight="700">Trevok</text>
 <text x="351" y="159" fill="#f6c177" font-size="12">privado</text><g transform="translate(330.9 148) scale(0.583)" fill="none" stroke="#f6c177" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></g>

@@ -69,8 +69,6 @@ def icon(name, x, y, size, color):
 def frame(w, h, title, body, extra_css=""):
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{title}">
 <defs>
-<filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/>
-<feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.92  0 0 0 0 0.86  0 0 0 0.12 0"/></filter>
 <radialGradient id="gl" cx="1" cy="0" r="1"><stop offset="0" stop-color="{PURPLE}" stop-opacity=".3"/><stop offset="1" stop-color="{PURPLE}" stop-opacity="0"/></radialGradient>
 <linearGradient id="pg" x1="0" x2="1"><stop offset="0" stop-color="{PINK}"/><stop offset="1" stop-color="{AMBER}"/></linearGradient>
 <linearGradient id="ar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{PINK}" stop-opacity=".45"/><stop offset="1" stop-color="{PURPLE}" stop-opacity="0"/></linearGradient>
@@ -83,7 +81,7 @@ def frame(w, h, title, body, extra_css=""):
 <rect width="{w}" height="{h}" fill="{BG1}"/><rect width="{w}" height="{h}" fill="url(#gl)"/>
 <text x="24" y="38" fill="{PINK}" font-size="16" font-weight="700">{title}</text>
 {body}
-<rect width="{w}" height="{h}" filter="url(#grain)"/>
+<rect width="{w}" height="{h}" fill="#ffebdb" fill-opacity=".055"/>
 </g>
 <rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="14" fill="none" stroke="{LINE}" stroke-width="1.5"/>
 </svg>"""
