@@ -45,10 +45,11 @@
 <img src="assets/title-projects.svg" width="100%" alt="proyectos" />
 
 <div align="center">
-  <a href="https://github.com/SantiagoCusirramos/Banco_Nacional_Arequipa"><img src="assets/project-bna.svg" width="49%" alt="BNA Tarjetas" /></a>
-  <img src="assets/project-smartventas.svg" width="49%" alt="SmartVentas" />
-  <img src="assets/project-trevok.svg" width="49%" alt="Trevok" />
-  <a href="https://github.com/MiguelAngelQH/el-taller-de-mascaras"><img src="assets/project-taller.svg" width="49%" alt="El Taller de Máscaras" /></a>
+  <a href="https://github.com/MiguelAngelQH/DEMBOX"><img src="assets/project-dembox.svg" width="100%" alt="DEMBOX: plugin VST3 granular para melodías de reggaetón" /></a>
+  <a href="https://github.com/MiguelAngelQH/amusic-pro"><img src="assets/project-amusic.svg" width="100%" alt="Amusic PRO: analizador de música y armador de sets para DJs" /></a>
+  <a href="https://github.com/MiguelAngelQH/colegio-conectado"><img src="assets/project-colegio.svg" width="100%" alt="Colegio Conectado: gestión escolar para colegios públicos del Perú" /></a>
+  <img src="assets/project-trevok.svg" width="49%" alt="Trevok: sistema de gestión para constructoras" />
+  <a href="https://github.com/SantiagoCusirramos/Banco_Nacional_Arequipa"><img src="assets/project-bna.svg" width="49%" alt="BNA Tarjetas: módulo de tarjetas de débito" /></a>
 </div>
 
 <div align="center"><img src="assets/divider-wave.svg" width="100%" alt="" /></div>

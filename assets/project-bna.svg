@@ -1,49 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 190" width="440" height="190" role="img" aria-label="BNA · Tarjetas">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 314" width="440" height="314" role="img" aria-label="BNA · Tarjetas: Módulo de tarjetas de débito del banco que construimos en la UCSM.">
 <defs>
-<linearGradient id="bd" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="440" y2="0"><stop offset="0" stop-color="#2a3b60"/><stop offset=".42" stop-color="#2a3b60"/><stop offset=".5" stop-color="#f2a7c3"/><stop offset=".58" stop-color="#2a3b60"/><stop offset="1" stop-color="#2a3b60"/>
-<animateTransform attributeName="gradientTransform" type="translate" values="-440 0;440 0" dur="5s" repeatCount="indefinite"/></linearGradient>
-<radialGradient id="gl" cx="1" cy="0" r="1"><stop offset="0" stop-color="#4f78d1" stop-opacity=".35"/><stop offset="1" stop-color="#4f78d1" stop-opacity="0"/></radialGradient>
-<filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" seed="1"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.92  0 0 0 0 0.86  0 0 0 0.14 0"/></filter><clipPath id="c"><rect x="1" y="1" width="438" height="188" rx="14"/></clipPath>
+<clipPath id="c"><rect width="440" height="300" rx="22"/></clipPath><clipPath id="p"><rect x="18" y="126" width="404" height="156" rx="18"/></clipPath>
+<filter id="soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="34"/></filter>
+<filter id="frost" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="9"/></filter>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b2f5c"/><stop offset="1" stop-color="#0a1020"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset=".4" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity=".38"/></linearGradient>
+<g id="scene"><rect width="440" height="300" fill="url(#bg)"/>
+<circle class="o1" cx="90" cy="70" r="80" fill="#c8708f" opacity=".55" filter="url(#soft)"/><circle class="o2" cx="360" cy="210" r="95" fill="#3f7be0" opacity=".55" filter="url(#soft)"/>
+<linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8fb6ff" stop-opacity=".7"/><stop offset="1" stop-color="#12265a" stop-opacity=".8"/></linearGradient><g class="cd"><g transform="translate(0 14) rotate(-8 220 90)">
+<rect x="112" y="16" width="216" height="136" rx="14" fill="#2f5bb8"/><rect x="112" y="16" width="216" height="136" rx="14" fill="url(#cg)"/>
+<rect x="132" y="56" width="32" height="24" rx="5" fill="#f6c177"/><path d="M132 68h32M148 56v24" stroke="#8a6330" stroke-width="1.2"/>
+<path d="M174 60a10 10 0 0 1 0 16M180 56a16 16 0 0 1 0 24" fill="none" stroke="#f4e6d8" stroke-width="2" stroke-linecap="round"/>
+<text x="132" y="42" fill="#f4e6d8" font-size="13" font-weight="700">BNA</text><circle cx="288" cy="38" r="9" fill="#f2a7c3" opacity=".9"/><circle cx="301" cy="38" r="9" fill="#f6c177" opacity=".8"/>
+<rect x="112.7" y="16.7" width="214.6" height="134.6" rx="13.4" fill="none" stroke="#fff" stroke-opacity=".5"/></g></g></g>
 </defs>
 <style>text{font-family:'JetBrains Mono','Cascadia Code','SF Mono',Menlo,Consolas,'Courier New',monospace}
-.ic{animation:f 4s ease-in-out infinite}@keyframes f{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
-.tw{animation:tw 3s ease-in-out infinite}@keyframes tw{0%,100%{opacity:.1}50%{opacity:.9}}
-
-.ff{animation:ff 7s ease-in-out infinite}
-@keyframes ff{0%{opacity:0;transform:translate(0,0)}30%{opacity:.9}70%{opacity:.6}100%{opacity:0;transform:translate(14px,-40px)}}
-.shoot{animation:shoot 9s ease-in infinite;opacity:0}
-@keyframes shoot{0%{opacity:0;transform:translate(0,0)}2%{opacity:1}9%{opacity:0;transform:translate(320px,120px)}100%{opacity:0;transform:translate(320px,120px)}}
-.plane{animation:plane 45s linear infinite}
-@keyframes plane{from{transform:translateX(0)}to{transform:translateX(-1400px)}}
-.bl{animation:bl 1.2s steps(1) infinite}@keyframes bl{50%{opacity:0}}
-.neon{animation:neon 5s infinite}
-@keyframes neon{0%,100%{opacity:1}47%{opacity:1}48%{opacity:.25}50%{opacity:1}52%{opacity:.4}53%{opacity:1}}
-
-</style>
+@keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(46px,-24px)}}
+@keyframes sheen{0%,55%{transform:translateX(-420px)}85%,100%{transform:translateX(980px)}}
+.o1{animation:drift 13s ease-in-out infinite}.o2{animation:drift 17s ease-in-out infinite reverse}
+.sheen{animation:sheen 9s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.sheen{opacity:0}}
+.cd{animation:fl 7s ease-in-out infinite}@keyframes fl{0%,100%{transform:translateY(2px)}50%{transform:translateY(-6px)}}</style>
 <g clip-path="url(#c)">
-<rect width="440" height="190" fill="#111a2e"/><rect width="440" height="190" fill="url(#gl)"/>
-<circle class="tw" cx="137" cy="44" r="0.7" fill="#f4e6d8" style="animation-duration:4.6s;animation-delay:-2.4s"/>
-<circle class="tw" cx="26" cy="22" r="1.1" fill="#f4e6d8" style="animation-duration:3.3s;animation-delay:-3.4s"/>
-<circle class="tw" cx="64" cy="48" r="0.9" fill="#f4e6d8" style="animation-duration:3.9s;animation-delay:-3.1s"/>
-<circle class="tw" cx="184" cy="23" r="1.4" fill="#f4e6d8" style="animation-duration:4.8s;animation-delay:-3.9s"/>
-<circle class="tw" cx="249" cy="18" r="0.6" fill="#f4e6d8" style="animation-duration:4.9s;animation-delay:-3.5s"/>
-<circle class="tw" cx="364" cy="20" r="1.2" fill="#f4e6d8" style="animation-duration:4.9s;animation-delay:-4.2s"/>
-<circle class="tw" cx="265" cy="19" r="1.0" fill="#f4e6d8" style="animation-duration:4.7s;animation-delay:-1.9s"/>
-<circle class="tw" cx="301" cy="36" r="1.5" fill="#f4e6d8" style="animation-duration:4.4s;animation-delay:-1.4s"/>
-<circle class="tw" cx="1" cy="16" r="1.0" fill="#f4e6d8" style="animation-duration:3.8s;animation-delay:-4.1s"/>
-<circle class="tw" cx="390" cy="3" r="1.4" fill="#f4e6d8" style="animation-duration:4.4s;animation-delay:-4.3s"/><circle class="ff" cx="249" cy="115" r="2.4" fill="#f2a7c3" style="animation-duration:7.7s;animation-delay:-8.2s"/>
-<circle class="ff" cx="159" cy="98" r="2.0" fill="#a8c8f5" style="animation-duration:5.8s;animation-delay:-6.8s"/>
-<circle class="ff" cx="393" cy="111" r="2.0" fill="#f2a7c3" style="animation-duration:6.6s;animation-delay:-6.4s"/>
-<circle class="ff" cx="390" cy="143" r="1.2" fill="#a8c8f5" style="animation-duration:6.8s;animation-delay:-0.8s"/>
-<circle class="ff" cx="343" cy="159" r="1.5" fill="#f2a7c3" style="animation-duration:7.1s;animation-delay:-2.3s"/>
-<g class="ic"><rect x="22" y="22" width="40" height="40" rx="11" fill="#1a2744"/><g transform="translate(32 32) scale(0.8333333333333334)" fill="none" stroke="#f6c177" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></g></g>
-<text x="76" y="49" fill="#f4e6d8" font-size="18" font-weight="700">BNA · Tarjetas</text>
-<rect x="323" y="28" width="99" height="24" rx="12" fill="#0a0f1e" stroke="#2a3b60"/>
-<g transform="translate(333.2 33) scale(0.5833333333333334)" fill="none" stroke="#f2a7c3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></g>
-<text x="353" y="44" fill="#f2a7c3" font-size="12">académico</text>
-<text x="22" y="98" fill="#8399c2" font-size="13">API de tarjetas de débito del banco académico:</text><text x="22" y="118" fill="#8399c2" font-size="13">emisión, consulta, bloqueo y estados.</text>
-<rect x="22" y="148" width="61" height="24" rx="12" fill="#1a2744" stroke="#2a3b60" stroke-width="1"/><text x="53" y="164" text-anchor="middle" fill="#a8c8f5" font-size="12" font-weight="400">Python</text><rect x="91.2" y="148" width="68" height="24" rx="12" fill="#1a2744" stroke="#2a3b60" stroke-width="1"/><text x="125" y="164" text-anchor="middle" fill="#a8c8f5" font-size="12" font-weight="400">FastAPI</text><rect x="167.60000000000002" y="148" width="54" height="24" rx="12" fill="#1a2744" stroke="#2a3b60" stroke-width="1"/><text x="195" y="164" text-anchor="middle" fill="#a8c8f5" font-size="12" font-weight="400">MySQL</text><rect x="229.60000000000002" y="148" width="61" height="24" rx="12" fill="#1a2744" stroke="#2a3b60" stroke-width="1"/><text x="260" y="164" text-anchor="middle" fill="#a8c8f5" font-size="12" font-weight="400">Docker</text>
-<rect width="440" height="190" filter="url(#grain)"/>
+<use href="#scene"/>
+<g clip-path="url(#p)"><use href="#scene" filter="url(#frost)"/><rect x="18" y="126" width="404" height="156" fill="#0d1830" opacity=".6"/></g>
+<rect x="18.75" y="126.75" width="402.5" height="154.5" rx="17.5" fill="#fff" fill-opacity=".04" stroke="url(#edge)" stroke-width="1.5"/>
+<text x="38" y="161" fill="#f4e6d8" font-size="21" font-weight="700">BNA · Tarjetas</text>
+<text x="336" y="159" fill="#f2a7c3" font-size="12">en equipo</text><g transform="translate(316.3 148) scale(0.583)" fill="none" stroke="#f2a7c3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></g>
+<text x="38" y="188" fill="#c9d6ee" font-size="13.5">Módulo de tarjetas de débito del banco</text><text x="38" y="208" fill="#c9d6ee" font-size="13.5">que construimos en la UCSM.</text>
+<rect x="36.0" y="240" width="67.4" height="26" rx="13" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".22"/><text x="69.7" y="257.5" text-anchor="middle" fill="#a8c8f5" font-size="13">Python</text><rect x="110.4" y="240" width="75.3" height="26" rx="13" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".22"/><text x="148.1" y="257.5" text-anchor="middle" fill="#a8c8f5" font-size="13">FastAPI</text><rect x="192.7" y="240" width="59.5" height="26" rx="13" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".22"/><text x="222.5" y="257.5" text-anchor="middle" fill="#a8c8f5" font-size="13">MySQL</text><rect x="259.2" y="240" width="67.4" height="26" rx="13" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".22"/><text x="292.9" y="257.5" text-anchor="middle" fill="#a8c8f5" font-size="13">Docker</text>
 </g>
-<rect x="1" y="1" width="438" height="188" rx="14" fill="none" stroke="url(#bd)" stroke-width="1.5"/>
+<rect x=".75" y=".75" width="438.5" height="298.5" rx="21.5" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
 </svg>
